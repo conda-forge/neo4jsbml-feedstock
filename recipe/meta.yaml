@@ -1,5 +1,5 @@
 {% set name = "neo4jsbml" %}
-{% set version = "1.0.1" %}
+{% set version = "1.0.2" %}
 
 package:
   name: {{ name }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/brsynth/{{ name }}/archive/{{ version }}.tar.gz
-  sha256: 4e466cc88682d9f6a436af1026d0a81586af9ccd2e9340f5f92369399af07966
+  sha256: f10f5688ea47050a3e7600972f195c5f7c4fe2aaede0c2fb2aaa7594b9f97a3d
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: {{ PYTHON }} -m pip install -vv .
   entry_points:
